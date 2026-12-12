@@ -12,5 +12,8 @@ A browsable index of 446 declassified US government UAP/UFO documents (releases 
 - **The PDFs here are reduced-size copies.** For full-quality scans, use the original public releases.
 - Videos are not included in this version.
 
+## Source and reuse
+The documents come from the U.S. Department of War's PURSUE release database, https://www.war.gov/UFO/ (releases published from May 2026), and were issued by DOW and other agencies (FBI, CIA, NASA, FAA, DOE, State and others). The war.gov Privacy & Security page says information on the site is public and may be distributed or copied unless otherwise specified, and asks for appropriate credit. Some documents may contain third-party material; check the original release for restrictions. This project is not affiliated with the U.S. government.
+
 ## Use
 Open `index.html` in a browser, or serve the folder with any static host (for example GitHub Pages). All links are relative, so keep the folder structure as it is.
