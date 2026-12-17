@@ -19,4 +19,4 @@ The documents come from the U.S. Department of War's PURSUE release database, ht
 Open `index.html` in a browser, or serve the folder with any static host (for example GitHub Pages). All links are relative, so keep the folder structure as it is.
 
 ## Voyager tracker
-`voyager/index.html` is a 3D model of the solar system showing where Voyager 1 and 2 are today. Positions come from NASA JPL Horizons and news from NASA's Voyager feed; `.github/workflows/voyager-update.yml` runs `voyager/update_voyager.py` daily to refresh `voyager/data.json`. Planet positions are computed in the page with Astronomy Engine. The heliosphere shape is illustrative.
+Moved to its own repo: https://github.com/mattipuh/voyager (live: https://mattipuh.github.io/voyager/).
